@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/default.php" source-language="en" target-language="de">
+    <body>
+      <trans-unit id="PTY.dboppch_random_page.0">
+        <source>Random page</source>
+        <target>Zufallsseite</target>
+      </trans-unit>
+      <trans-unit id="PTY.dboppch_random_page.1">
+        <source>Redirects visitors to a randomly selected page.</source>
+        <target>Leitet Besucher auf eine zufällig ausgewählte Seite weiter.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

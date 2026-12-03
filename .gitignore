@@ -1,0 +1,29 @@
+# Dependencies and local Composer credentials
+/auth.json
+/composer.phar
+/composer.lock
+/vendor/
+
+# Test and analysis caches
+/.php-cs-fixer.cache
+/.php-cs-fixer.php
+/.phpstan/
+/.phpstan.cache
+/.phpstan.result-cache
+/.phpunit.cache/
+/.phpunit.result.cache
+/phpunit.xml
+/coverage/
+
+# Local environment and editor files
+/.env
+/.env.local
+/.env.*.local
+/.fleet/
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
+
+# Internal project notes
+/docs/

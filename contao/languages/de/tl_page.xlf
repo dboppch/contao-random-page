@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_page.php" source-language="en" target-language="de">
+    <body>
+      <trans-unit id="tl_page.dboppch_random_page_legend">
+        <source>Random target</source>
+        <target>Zufallsziel</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPageMode.0">
+        <source>Selection mode</source>
+        <target>Auswahlmodus</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPageMode.1">
+        <source>Choose how the target candidates are determined.</source>
+        <target>Legt fest, wie die möglichen Zielseiten bestimmt werden.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPageModeOptions.pages">
+        <source>Selected pages</source>
+        <target>Ausgewählte Seiten</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPageModeOptions.children">
+        <source>Direct child pages</source>
+        <target>Direkte Unterseiten</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPages.0">
+        <source>Target pages</source>
+        <target>Zielseiten</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPages.1">
+        <source>Select the pages from which one target will be chosen at random.</source>
+        <target>Wähle die Seiten aus, aus denen zufällig ein Ziel bestimmt wird.</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPageParent.0">
+        <source>Parent page</source>
+        <target>Elternseite</target>
+      </trans-unit>
+      <trans-unit id="tl_page.dboppchRandomPageParent.1">
+        <source>A random direct child of this page will be used as the target.</source>
+        <target>Eine zufällige direkte Unterseite dieser Seite wird als Ziel verwendet.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

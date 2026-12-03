@@ -1,0 +1,67 @@
+{
+    "name": "dboppch/contao-random-page",
+    "description": "Adds a Contao page type that redirects to a random page.",
+    "keywords": ["contao", "page-type", "random", "redirect"],
+    "homepage": "https://github.com/dboppch/contao-random-page",
+    "license": "LGPL-3.0-or-later",
+    "type": "contao-bundle",
+    "authors": [
+        {
+            "name": "David Bopp"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7 || ^6.0",
+        "contao/manager-plugin": "^2.13",
+        "symfony/config": "^7.4 || ^8.0",
+        "symfony/dependency-injection": "^7.4 || ^8.0",
+        "symfony/http-foundation": "^7.4 || ^8.0",
+        "symfony/http-kernel": "^7.4 || ^8.0",
+        "symfony/routing": "^7.4 || ^8.0",
+        "symfony/security-bundle": "^7.4 || ^8.0",
+        "symfony/yaml": "^7.4 || ^8.0"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3.0",
+        "phpstan/phpstan": "^2.0",
+        "phpunit/phpunit": "^11.0 || ^12.0"
+    },
+    "conflict": {
+        "contao/core": "*",
+        "contao/manager-plugin": "<2.0 || >=3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Dboppch\\ContaoRandomPageBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Dboppch\\ContaoRandomPageBundle\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "check": [
+            "composer validate --strict",
+            "@cs-check",
+            "@phpstan",
+            "@test"
+        ],
+        "cs-check": "php-cs-fixer check --diff --sequential",
+        "cs-fix": "php-cs-fixer fix --sequential",
+        "phpstan": "phpstan analyse --no-progress",
+        "test": "phpunit"
+    },
+    "config": {
+        "allow-plugins": {
+            "contao-components/installer": true,
+            "contao/manager-plugin": true,
+            "php-http/discovery": false
+        },
+        "sort-packages": true
+    },
+    "extra": {
+        "contao-manager-plugin": "Dboppch\\ContaoRandomPageBundle\\ContaoManager\\Plugin"
+    }
+}

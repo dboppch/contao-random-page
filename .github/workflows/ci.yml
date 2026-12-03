@@ -1,0 +1,49 @@
+name: CI
+
+on:
+    push:
+    pull_request:
+
+permissions: read-all
+
+jobs:
+    quality:
+        name: PHP ${{ matrix.php }} / Contao ${{ matrix.contao }}
+        runs-on: ubuntu-latest
+        strategy:
+            fail-fast: false
+            matrix:
+                include:
+                    - php: '8.3'
+                      contao: '^5.7'
+                    - php: '8.4'
+                      contao: '^6.0'
+
+        steps:
+            - name: Check out repository
+              uses: actions/checkout@v4
+
+            - name: Set up PHP
+              uses: shivammathur/setup-php@v2
+              with:
+                  php-version: ${{ matrix.php }}
+                  coverage: none
+                  tools: composer:v2
+
+            - name: Validate Composer metadata
+              run: composer validate --strict
+
+            - name: Select Contao version
+              run: composer require --no-update "contao/core-bundle:${{ matrix.contao }}"
+
+            - name: Install dependencies
+              run: composer update --prefer-dist --no-interaction --no-progress
+
+            - name: Check coding style
+              run: composer cs-check
+
+            - name: Run static analysis
+              run: composer phpstan
+
+            - name: Run tests
+              run: composer test
